@@ -5,10 +5,11 @@ Python comes with a set of functions and modules already available for use.
 
 ### Built-in Functions
 These are functions that are always available without needing to import anything.
+- `print()`: Outputs text or variables to the console.
+- `input()`: Allows you to receive input from the user.
 - `len()`: Length of strings, lists, etc.
 - `max()` / `min()`: Find the highest/lowest values.
-- `pow()`: Power calculation.
-- `type()`: Check the data type.
+- `type()`: Check the data type of a variable.
 
 ### Built-in Modules
 Python’s "batteries included" philosophy means it has a standard library of modules you can `import`.
